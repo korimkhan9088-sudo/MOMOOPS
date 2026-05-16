@@ -1,5 +1,39 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Local data stores
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Runtime logs
 server*.out
 server*.err
+*.log
+
+# Local imports/exports that may contain creator or order data
+*.csv
+*.tsv
+*.xlsx
+*.xls
+exports/
+imports/
+downloads/
+backups/
+
+# Local caches and temporary files
+.cache/
+.tmp/
+tmp/
+temp/
+.DS_Store
+Thumbs.db

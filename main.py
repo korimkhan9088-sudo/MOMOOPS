@@ -60,6 +60,7 @@ def build_parser() -> argparse.ArgumentParser:
     add_parser.add_argument("--gmv-range")
     add_parser.add_argument("--avg-video-views", type=int)
     add_parser.add_argument("--sample-status")
+    add_parser.add_argument("--order-notes")
     add_parser.add_argument("--notes")
 
     connected_parser = subparsers.add_parser("mark-connected", help="把达人移动到已建联")
@@ -114,6 +115,7 @@ def main() -> None:
             "gmv_range": args.gmv_range,
             "avg_video_views": args.avg_video_views,
             "sample_status": args.sample_status,
+            "order_notes": args.order_notes,
             "notes": args.notes,
         }
         creator = {key: value for key, value in creator.items() if value is not None}
